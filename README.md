@@ -21,7 +21,7 @@ No projeto, rode o comando que orquestra todo o pipeline:
 ```
 /refazer-site https://site-do-cliente.com.br
 # ou
-/refazer-site oficina mecânica em Maringá, foco em orçamento por WhatsApp
+/refazer-site oficina mecânica em (cidade), foco em orçamento por WhatsApp
 ```
 Fluxo: briefing → `designer` (gera o design system) → conteúdo (`site.ts`) →
 `frontend` (implementa as seções) → revisão pelo checklist.
